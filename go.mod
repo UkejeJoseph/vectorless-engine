@@ -1,12 +1,10 @@
 module github.com/hallelx2/vectorless-engine
 
-go 1.25.0
-
-toolchain go1.25.11
+go 1.26.0
 
 require (
 	cloud.google.com/go/storage v1.62.1
-	connectrpc.com/connect v1.20.0
+	connectrpc.com/connect v1.21.1
 	github.com/aws/aws-sdk-go-v2 v1.41.6
 	github.com/aws/aws-sdk-go-v2/config v1.32.16
 	github.com/aws/aws-sdk-go-v2/credentials v1.19.15
